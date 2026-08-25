@@ -1,0 +1,9 @@
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.idea/
+.vscode/
+*.swp
+*~
