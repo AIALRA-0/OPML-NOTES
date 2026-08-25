@@ -1,7 +1,6 @@
 <div align="center">
 
-# OPML NOTES
-
+<h1 align="center">OPML NOTES</h1>
 **Downloadable, searchable, and portable bilingual circuit-study outlines**
 
 Personal reading notes for the ninth edition of *The Analysis and Design of Linear Circuits*, stored as an OPML 2.0 file
