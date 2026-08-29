@@ -1,7 +1,6 @@
 <div align="center">
 
-# OPML NOTES
-
+<h1 align="center">OPML NOTES</h1>
 **可下载、可检索、可迁移的双语电路学习大纲**
 
 把《线性电路分析与设计》第 9 版的个人读书笔记保存为开放大纲处理标记语言 2.0 文件
